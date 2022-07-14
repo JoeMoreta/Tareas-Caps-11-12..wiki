@@ -35,7 +35,9 @@
 
 ![image](https://user-images.githubusercontent.com/105681693/179043675-d0cbc697-ee3c-41db-ba22-3a29df17a25f.png)
 
+![image](https://user-images.githubusercontent.com/105681693/179043740-870fb328-9be2-4a19-a7ec-602593479786.png)
 
+![image](https://user-images.githubusercontent.com/105681693/179043806-335816a0-0e53-4c1b-a736-2b3d3203fb4e.png)
 
 
 ### Capítulo 12:
