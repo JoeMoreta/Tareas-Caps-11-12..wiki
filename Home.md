@@ -1,8 +1,8 @@
 # **Tarea Capítulos 11 y 12**
 ## **1.	Objetivos:**
-- 
-- 
-- 
+- Aprender sobre las corrientes y voltajes alternos con sus propiedades
+- Conocer los capacitores, su función y unidad de medida.
+
 ## **Marco Teórico:**
 ### a) Capítulo 11:
 
