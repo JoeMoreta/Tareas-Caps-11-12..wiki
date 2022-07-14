@@ -13,9 +13,20 @@
 ![image](https://user-images.githubusercontent.com/105681693/178906166-adb30ada-b2dd-460d-94e2-d46fae5acb45.png)
 
 ## **Resolución de ejercicios:**
-### Capítulo 9:
+### Capítulo 11:
 
-### Capítulo 10:
+![image](https://user-images.githubusercontent.com/105681693/179043145-dc0ec0a3-da90-45af-9f07-93677de190cd.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179043191-a88848f6-033e-484c-a521-51a0f84ff731.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179043239-5d770dfc-c155-4c5a-a242-df2e742f0183.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179043257-3f3fbf3f-6570-4d4a-a4be-18e863121026.png)
+
+
+
+
+### Capítulo 12:
 
 
 ## Conclusiones:
