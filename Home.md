@@ -168,12 +168,12 @@ Consta de capas alternas de laminillas metálicas y delgadas hojas de mica. Las 
 
 
 ## Conclusiones:
-- 
-- 
+- Desarrollamos conocimiento acerca de los capacitores, su forma de sumar en serie y paralelo con ejercicios propuestos y la utilidad que tienen almacenando energía.
+- Aprendimos lo que es una fuente de corriente o voltaje alterna, sus funciones junto con ejercicios propuestos y la utilidad que tienen.
 
 ## Recomendaciones:
-- 
-- 
+- Practicar más la teoría propuesta, puesto que sin la práctica el conocimiento se pierde.
+- Investigar acerca de las corrientes y voltajes alternos, es un mundo muy grande por explorar.
 
 ## Bibliografía:
 
