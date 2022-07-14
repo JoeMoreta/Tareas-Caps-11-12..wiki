@@ -166,6 +166,41 @@ Consta de capas alternas de laminillas metálicas y delgadas hojas de mica. Las 
 
 ![image](https://user-images.githubusercontent.com/105681693/179067105-c53b66dc-1c1d-48e5-a1a0-32c7c4acb6c9.png)
 
+![image](https://user-images.githubusercontent.com/105681693/179067909-c0f46674-8291-4667-b9ed-44c5d474d381.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179068023-9003aab3-d96f-4b05-81d3-ab3eb61f55da.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179068071-a926f985-3b29-4689-a165-72a213901bb7.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179068119-410c761b-e4cb-4530-ad29-b406f8887b63.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179068349-2c140262-ab0e-4bc1-bd43-f471bf363e4b.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179068372-f3817195-c279-4b47-a61f-13d961cb9127.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179068415-48c531ae-046a-476e-94c3-0c847e21023a.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179068438-c943e4f0-ae4a-458e-b253-62643cb0f504.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179068482-cc71173c-d735-42e0-85e5-4883e123f2c7.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179068499-91bc78bb-ae40-4547-bf7d-fb363f014102.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179068608-79a73642-a0e1-4935-8ce8-b03b8a5a7119.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179068721-1b333af6-99f3-4e28-b2c3-e6c31279c93a.png)
+![image](https://user-images.githubusercontent.com/105681693/179068792-60206ddd-8838-4aa3-91c6-10c3c0322633.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179068834-17bd1837-32dd-451b-8188-538aa7ca8c21.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179068887-7f1d7d40-4b24-4b6b-a2c2-fda869d18df9.png)
+
+Todas las frecuencias son de 15 kHz.
+
+![image](https://user-images.githubusercontent.com/105681693/179068973-55d66c3b-bc19-4fe4-b92e-160def9c1eba.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179068991-26f30522-e880-4244-8108-e74478c003c7.png)
+
 
 ## Conclusiones:
 - Desarrollamos conocimiento acerca de los capacitores, su forma de sumar en serie y paralelo con ejercicios propuestos y la utilidad que tienen almacenando energía.
