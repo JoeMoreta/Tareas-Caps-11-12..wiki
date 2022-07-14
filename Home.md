@@ -72,10 +72,62 @@
 
 ![image](https://user-images.githubusercontent.com/105681693/179064185-e72cd3c5-6806-4c7e-816e-f7a6655de592.png)
 
+![image](https://user-images.githubusercontent.com/105681693/179064322-eccd4fdb-d861-424f-99bb-c137aff411cc.png)
 
+![image](https://user-images.githubusercontent.com/105681693/179064346-39f0a2ba-6e18-4b0d-b62e-0ce0a2b6031c.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179064432-6f81fe48-5e92-4fc1-b2d4-eece98955acd.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179064482-24f720f2-11bc-4c65-b088-2ac03c7820e2.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179064511-f9a0ece0-2993-410e-85be-c995be69770d.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179064534-103468fd-c47d-4dfa-948e-0d73e80fd719.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179064563-ec676e97-a370-44c1-bb11-12910354323d.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179064603-2503c213-4794-422b-b1c2-4b297b73333c.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179064624-120f7c2b-32b6-42e1-83d6-e44f4e06844d.png)
 
 
 ### Capítulo 12:
+
+![image](https://user-images.githubusercontent.com/105681693/179064668-204d5b9d-30c3-450f-b08c-1afd56f640cd.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179064695-a9d1fc3b-1003-400c-93e8-36ece0e5cdb2.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179064725-613faedf-760a-4cf3-80ea-51124597eac7.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179064748-0e865026-0fe0-42c0-9fe6-12ac211b98de.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179065005-a242bd39-87db-4e93-a5bb-8d4f9aa639eb.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179065129-6293cb1c-0e6d-40b7-9051-1d790a1ba662.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179065080-d73cb5bd-dabc-4853-94eb-708be44c3480.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179065195-fa1d7a58-afa5-4f5b-b779-7dfa3e82aeda.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179065261-7367cea1-8c80-4a70-bf1d-00e9502d87d3.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179065306-0c9296d4-9bd7-4c90-9dea-e1eb5ae875a9.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179065348-a0c49ab7-ecbb-4cf3-b8d0-6dbf3e2b4786.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179065390-714f6b92-aae8-4cf9-8ac8-7725e7e40f8c.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179065435-358c1653-e5aa-42e9-814b-ecaf86f902db.png)
+
+Consta de capas alternas de laminillas metálicas y delgadas hojas de mica. Las laminillas metálicas forman la placa, con las laminillas alternas conectadas entre sí para incrementar el área de placas. Se utilizan más capas para incrementar el área de placas, y por tanto, se incrementa la capacitancia. El apilamiento de hojas de mica/laminillas se encapsula en un material aislante.
+
+![image](https://user-images.githubusercontent.com/105681693/179065590-dae048b3-0796-45ae-8675-fabc8300f9bc.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179065636-d5c0f629-3021-40a9-8efe-77d522f29b8c.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179065764-9b231bd6-b0aa-42e6-bcff-dc3c4ac2de0f.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179065886-f678b3f9-2025-4679-b28c-143c185c3b4f.png)
 
 
 ## Conclusiones:
