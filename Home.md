@@ -39,6 +39,28 @@
 
 ![image](https://user-images.githubusercontent.com/105681693/179043806-335816a0-0e53-4c1b-a736-2b3d3203fb4e.png)
 
+![image](https://user-images.githubusercontent.com/105681693/179063000-a5c2d3cd-8f6c-4b61-94d0-9a597a45cffa.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179063041-8adcc996-5e9a-4d15-9212-d95617badb54.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179063072-31b669ce-29ca-4ec8-b6cc-a09801528a90.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179063096-0125d745-0732-4bc9-9799-1c2f955357b0.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179063207-a8c3abc2-c57d-4273-9a8d-6998ec501d86.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179063276-2a1bd78a-3f4f-439a-bd5e-a1b4ee828856.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179063387-59d14d34-bd22-490a-88d6-e3a9ef137de1.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179063410-209a3cd9-1f37-45e1-9712-40486c3f895c.png)
+![image](https://user-images.githubusercontent.com/105681693/179063430-d3b0f7e1-d50b-4971-bf3c-61a76f6b85e8.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179063523-839f17e5-0dcd-49f8-ac19-f8232f658120.png)
+
+
+
+
 
 ### Capítulo 12:
 
