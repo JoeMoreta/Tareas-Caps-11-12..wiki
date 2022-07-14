@@ -129,6 +129,43 @@ Consta de capas alternas de laminillas metálicas y delgadas hojas de mica. Las 
 
 ![image](https://user-images.githubusercontent.com/105681693/179065886-f678b3f9-2025-4679-b28c-143c185c3b4f.png)
 
+![image](https://user-images.githubusercontent.com/105681693/179066280-4a2b4356-b69f-4c12-a40b-68d44dd8a640.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179066360-40f8b0e4-a8d5-4935-a0ba-25c5ce376879.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179066369-23a7f9dd-d195-44f6-9e3a-1a517049c513.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179066385-49429521-f972-491b-ba4a-ca483fbfe401.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179066456-b81699e7-f117-498b-9a21-f50db9ba14b9.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179066476-210c16e2-6717-4502-bab7-11139b85c2bb.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179066543-b4a36e75-c103-45d9-8e52-0a7493fce316.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179066561-dcc808d3-1474-4e51-b64d-49a459d1b44a.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179066594-623c5b3a-87ea-44a8-849f-d98de436d873.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179066635-d585979d-e9dc-4afd-b51b-4ebd98caf54e.png)
+![image](https://user-images.githubusercontent.com/105681693/179066667-7f80d42a-5830-4e5a-9f94-5fa64838358f.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179066745-f893992c-4ca7-4577-bdd6-c10e30d16fea.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179066780-e7321ba1-451b-4b53-9d21-43db1d51aba2.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179066861-4706583b-61e8-4ab7-8d4d-d4761bc6ac66.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179066892-751e648c-861b-4b8b-bf71-7858107a2ba3.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179067024-da87eab6-bb14-44fb-891d-83a8bf538efc.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179067048-f5949a90-2c24-47d5-a6c7-f053b8ec1dd7.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179067085-473d0fd7-18b5-4f3b-9ed2-257dd0bb5feb.png)
+
+![image](https://user-images.githubusercontent.com/105681693/179067105-c53b66dc-1c1d-48e5-a1a0-32c7c4acb6c9.png)
+
 
 ## Conclusiones:
 - 
